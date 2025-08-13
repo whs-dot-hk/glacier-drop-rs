@@ -1,0 +1,11 @@
+[package]
+name = "daedalue"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bip39 = "2.2"
+cardano-serialization-lib = "15.0"
+serde_cbor = "0.11"
+hex = "0.4"
+anyhow = "1.0"
